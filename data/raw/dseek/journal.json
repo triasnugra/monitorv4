@@ -734,13 +734,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.73,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 21,
   "prev": "eaac8b48d0220a5d6541",
-  "h": "5c227cd46187ffada711"
+  "h": "5c227cd46187ffada711",
+  "tx": 1795916914792,
+  "bm": {
+   "e": 60165.06,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795442400000
+  },
+  "bi": {
+   "e": 60165.06,
+   "h": "kedaluwarsa",
+   "R": -0.245,
+   "tx": 1795916914792
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|XAUT",
@@ -877,13 +890,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 27,
   "prev": "3c354abc38cf85fdf60f",
-  "h": "5781c4a717ba38a00ef7"
+  "h": "5781c4a717ba38a00ef7",
+  "tx": 1795919048793
  },
  {
   "id": "2026-11-28|Aturan Eliz|BTC",
@@ -907,5 +921,51 @@
   "seq": 28,
   "prev": "5781c4a717ba38a00ef7",
   "h": "e7914e7ea12581036d84"
+ },
+ {
+  "id": "2026-11-29|Aturan Eliz|ASTER",
+  "waktu": "2026-11-29 04:39 UTC",
+  "t": 1795927151721,
+  "due": 1796531951721,
+  "agen": "Aturan Eliz",
+  "aset": "ASTER",
+  "arah": "LONG",
+  "entry": 0.4813,
+  "sl": 0.46686,
+  "tp": 0.51018,
+  "harga_awal": 0.4919,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
+  "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "1eea4198621d8ad0",
+  "fwd": 1,
+  "seq": 29,
+  "prev": "e7914e7ea12581036d84",
+  "h": "740b3d3eea8e67cd1a8c"
+ },
+ {
+  "id": "2026-11-29|Aturan Eliz|ETH",
+  "waktu": "2026-11-29 04:39 UTC",
+  "t": 1795927151823,
+  "due": 1796531951823,
+  "agen": "Aturan Eliz",
+  "aset": "ETH",
+  "arah": "SHORT",
+  "entry": 1654,
+  "sl": 1764,
+  "tp": 1434.1,
+  "harga_awal": 1647.39,
+  "keyakinan": "",
+  "alasan": "Wolf: breakout trendline gagal, searah tren",
+  "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "1eea4198621d8ad0",
+  "fwd": 1,
+  "seq": 30,
+  "prev": "740b3d3eea8e67cd1a8c",
+  "h": "2b7c6933edc011f15d4f"
  }
 ]
