@@ -28492,13 +28492,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 800,
   "prev": "ef7d9ddff7a80a331f08",
-  "h": "fb71e8571ac8ac3da1f5"
+  "h": "fb71e8571ac8ac3da1f5",
+  "tx": 1795939200000,
+  "bm": {
+   "e": 6.702,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795705200000
+  },
+  "bi": {
+   "e": 6.702,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795939200000
+  }
  },
  {
   "id": "2026-11-26|Aturan Eliz|ETH",
@@ -28798,7 +28811,19 @@
   "seq": 813,
   "prev": "6bba5077edc471d0c8bd",
   "h": "2d269998c67c23d63ff7",
-  "tx": 1795798800000
+  "tx": 1795798800000,
+  "bm": {
+   "e": 36.09,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795788000000
+  },
+  "bi": {
+   "e": 36.09,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795957200000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|ONE",
@@ -28815,13 +28840,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 814,
   "prev": "2d269998c67c23d63ff7",
-  "h": "5509ed23723ce75f1b03"
+  "h": "5509ed23723ce75f1b03",
+  "tx": 1795935600000,
+  "bm": {
+   "e": 0.001144,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795759200000
+  },
+  "bi": {
+   "e": 0.001144,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795791600000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|XRP",
@@ -29508,13 +29546,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 843,
   "prev": "7b0ff51e3680d65d2a66",
-  "h": "e71dfdb6f4219e357fe7"
+  "h": "e71dfdb6f4219e357fe7",
+  "tx": 1795960800000,
+  "bm": {
+   "e": 0.00000361,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795788000000
+  },
+  "bi": {
+   "e": 0.00000361,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795791600000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|ENA",
@@ -30257,13 +30308,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 875,
   "prev": "89ed246b3489c0207655",
-  "h": "215ef90f36f90fbe7e92"
+  "h": "215ef90f36f90fbe7e92",
+  "tx": 1795960800000,
+  "bm": {
+   "e": 0.00000352,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795863600000
+  },
+  "bi": {
+   "e": 0.00000352,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795899600000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|ENA",

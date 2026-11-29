@@ -25207,13 +25207,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal, OBV divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 816,
   "prev": "3e49a91a5feb233b1cf5",
-  "h": "07d00cae8a8b9e2d4020"
+  "h": "07d00cae8a8b9e2d4020",
+  "tx": 1795930920000
  },
  {
   "id": "2026-11-29|Aturan Eliz|ASTER",
