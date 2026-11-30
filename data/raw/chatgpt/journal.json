@@ -25270,13 +25270,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 817,
   "prev": "07d00cae8a8b9e2d4020",
-  "h": "bee7ccf4b2308692887c"
+  "h": "bee7ccf4b2308692887c",
+  "tx": 1796040000000,
+  "bm": {
+   "e": 0.4928,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796032800000
+  },
+  "bi": {
+   "e": 0.4928,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796040000000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|ETH",

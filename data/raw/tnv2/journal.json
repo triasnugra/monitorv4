@@ -27693,13 +27693,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 767,
   "prev": "94673a1400fce5de0781",
-  "h": "21cb70e7eaff27a5e3c0"
+  "h": "21cb70e7eaff27a5e3c0",
+  "tx": 1796068800000,
+  "bm": {
+   "e": 284.79,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795590000000
+  },
+  "bi": {
+   "e": 284.79,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795615200000
+  }
  },
  {
   "id": "2026-11-24|Aturan Eliz|MMT",
