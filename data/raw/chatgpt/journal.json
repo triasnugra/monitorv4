@@ -24234,13 +24234,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 758,
   "prev": "78fcb6917816a7ddfcee",
-  "h": "6b1e3453a28401250134"
+  "h": "6b1e3453a28401250134",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.9578,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795935600000
+  },
+  "bi": {
+   "e": 0.9578,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795766400000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|MMT",
@@ -24349,13 +24362,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 763,
   "prev": "bfc2b7ef12efa6d0e78e",
-  "h": "e0fac21fb3b10fcd8a01"
+  "h": "e0fac21fb3b10fcd8a01",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 61268.33,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795788000000
+  },
+  "bi": {
+   "e": 61268.33,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|NEAR",
@@ -24408,13 +24434,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 765,
   "prev": "aff1192c74ded2b3f187",
-  "h": "232d4dddbefd9f570dfa"
+  "h": "232d4dddbefd9f570dfa",
+  "tx": 1796281200000,
+  "bm": {
+   "e": 72.16,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795885200000
+  },
+  "bi": {
+   "e": 72.16,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796126400000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|BNB",
@@ -24438,7 +24477,19 @@
   "seq": 766,
   "prev": "232d4dddbefd9f570dfa",
   "h": "8dd97a7ef63e7eeec3df",
-  "tx": 1796198400000
+  "tx": 1796198400000,
+  "bm": {
+   "e": 560.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795791600000
+  },
+  "bi": {
+   "e": 560.3,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796288400000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|WBTC",
@@ -24455,13 +24506,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 767,
   "prev": "8dd97a7ef63e7eeec3df",
-  "h": "f58b55f8381e7737442e"
+  "h": "f58b55f8381e7737442e",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 61314.71,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795788000000
+  },
+  "bi": {
+   "e": 61314.71,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|INIT",
@@ -24501,13 +24565,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 769,
   "prev": "200eb117e9f30e9e95c4",
-  "h": "838e04595d78ed816292"
+  "h": "838e04595d78ed816292",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 4.821,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795791600000
+  },
+  "bi": {
+   "e": 4.821,
+   "h": "TP",
+   "R": 2,
+   "tx": 1795939200000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|SUI",
@@ -24560,13 +24637,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 1.04,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 771,
   "prev": "c0e294b6c3fc4de26fdc",
-  "h": "99dad699962c6ce1ed79"
+  "h": "99dad699962c6ce1ed79",
+  "tx": 1796350737711,
+  "bm": {
+   "e": 0.05734,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796288400000
+  },
+  "bi": {
+   "e": 0.05734,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|LTC",
@@ -24711,13 +24801,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 777,
   "prev": "95e19a602b64856bb22a",
-  "h": "2c0d244dd96d78de8a14"
+  "h": "2c0d244dd96d78de8a14",
+  "tx": 1796350737711,
+  "bm": {
+   "e": 3613.16,
+   "h": "kedaluwarsa",
+   "R": 0.991,
+   "tx": 1796350737711
+  },
+  "bi": {
+   "e": 3613.16,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796292000000
+  }
  },
  {
   "id": "2026-11-27|Aturan Eliz|ZRO",
@@ -24954,13 +25057,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 787,
   "prev": "ae5b3194acc7e228d9b2",
-  "h": "9451d42a53b8b2998028"
+  "h": "9451d42a53b8b2998028",
+  "tx": 1796281200000,
+  "bm": {
+   "e": 71.73,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795939200000
+  },
+  "bi": {
+   "e": 71.73,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|XRP",
@@ -24977,13 +25093,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 788,
   "prev": "9451d42a53b8b2998028",
-  "h": "af9cf5a92658950aedce"
+  "h": "af9cf5a92658950aedce",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.9506,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795939200000
+  },
+  "bi": {
+   "e": 0.9506,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796277600000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|HAEDAL",
@@ -25092,13 +25221,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 793,
   "prev": "58dd0deda2f98d45026b",
-  "h": "ace28fc362b1234489a5"
+  "h": "ace28fc362b1234489a5",
+  "tx": 1796299200000
  },
  {
   "id": "2026-11-28|Aturan Eliz|ETH",
@@ -25168,7 +25298,19 @@
   "seq": 796,
   "prev": "e31c8e59cff3dffba7ac",
   "h": "eea9f2e1b91a73b12166",
-  "tx": 1796198400000
+  "tx": 1796198400000,
+  "bm": {
+   "e": 555.45,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 555.45,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796155200000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|XAUT",
@@ -25238,7 +25380,19 @@
   "seq": 799,
   "prev": "43434e1d39299fd78a30",
   "h": "6262a043d62dc906bebe",
-  "tx": 1796241600000
+  "tx": 1796241600000,
+  "bm": {
+   "e": 3.048,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796310000000
+  },
+  "bi": {
+   "e": 3.048,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|SUI",
@@ -25262,7 +25416,19 @@
   "seq": 800,
   "prev": "6262a043d62dc906bebe",
   "h": "bade0445b8ae9c60a4f2",
-  "tx": 1796094000000
+  "tx": 1796094000000,
+  "bm": {
+   "e": 0.6729,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795892400000
+  },
+  "bi": {
+   "e": 0.6729,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|LTC",
@@ -25581,13 +25747,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 813,
   "prev": "94c95aa7f1411054c1f9",
-  "h": "97e0e8f7037a21d504df"
+  "h": "97e0e8f7037a21d504df",
+  "tx": 1796281200000,
+  "bm": {
+   "e": 70.43,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 70.43,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795975200000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|XRP",
@@ -25604,13 +25783,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 814,
   "prev": "97e0e8f7037a21d504df",
-  "h": "3eab11e33ec382060589"
+  "h": "3eab11e33ec382060589",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.9319,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 0.9319,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796115600000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|MMT",
@@ -25799,7 +25991,19 @@
   "seq": 821,
   "prev": "c19364c651b7782acc49",
   "h": "a5954089eeda16ba2f0a",
-  "tx": 1796198400000
+  "tx": 1796198400000,
+  "bm": {
+   "e": 551.13,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796281200000
+  },
+  "bi": {
+   "e": 551.13,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796115600000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|OP",
@@ -25862,13 +26066,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 824,
   "prev": "5420ed1ec888bb71c2cd",
-  "h": "67dc4b8f55254b120e55"
+  "h": "67dc4b8f55254b120e55",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 4.643,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796090400000
+  },
+  "bi": {
+   "e": 4.643,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795975200000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|SUI",
@@ -25892,7 +26109,19 @@
   "seq": 825,
   "prev": "67dc4b8f55254b120e55",
   "h": "ad52b3d3fa39c1cfeb57",
-  "tx": 1796094000000
+  "tx": 1796094000000,
+  "bm": {
+   "e": 0.6514,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 0.6514,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795975200000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|LTC",
@@ -26008,7 +26237,19 @@
   "seq": 830,
   "prev": "19ae7e7c71e1ca039069",
   "h": "5ac5d23049ac10a46a5c",
-  "tx": 1796090400000
+  "tx": 1796090400000,
+  "bm": {
+   "e": 0.1442,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 0.1442,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-29|Aturan Eliz|LINK",
@@ -26094,13 +26335,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 834,
   "prev": "75d184f7189f752224a2",
-  "h": "8166f288cefa2b54cbba"
+  "h": "8166f288cefa2b54cbba",
+  "tx": 1796291640000,
+  "bm": {
+   "e": 0.2399,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795946400000
+  },
+  "bi": {
+   "e": 0.2399,
+   "h": "SL",
+   "R": -1,
+   "tx": 1795975200000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|SOXLB",
@@ -26209,13 +26463,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 839,
   "prev": "5f9f86390969a7251771",
-  "h": "69ef281cc1e83883f083"
+  "h": "69ef281cc1e83883f083",
+  "tx": 1796281200000,
+  "bm": {
+   "e": 72.07,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 72.07,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796126400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|XRP",
@@ -26232,13 +26499,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 840,
   "prev": "69ef281cc1e83883f083",
-  "h": "941863db19a435000e0c"
+  "h": "941863db19a435000e0c",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.945,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 0.945,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796288400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|BNB",
@@ -26255,13 +26535,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 841,
   "prev": "941863db19a435000e0c",
-  "h": "07401a7d44b8ae60854d"
+  "h": "07401a7d44b8ae60854d",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 557.1,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 557.1,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796198400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|NEAR",
@@ -26285,7 +26578,19 @@
   "seq": 842,
   "prev": "07401a7d44b8ae60854d",
   "h": "52c087b26700e3c71d28",
-  "tx": 1796241600000
+  "tx": 1796241600000,
+  "bm": {
+   "e": 2.987,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796306400000
+  },
+  "bi": {
+   "e": 2.987,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|KORUB",
@@ -26325,13 +26630,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 844,
   "prev": "6018af5e0874d6606b0d",
-  "h": "f8b7d887743843768ef3"
+  "h": "f8b7d887743843768ef3",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 4.687,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796050800000
+  },
+  "bi": {
+   "e": 4.687,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796079600000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|DOGE",
@@ -26568,13 +26886,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 854,
   "prev": "9af28d57812a10b322ae",
-  "h": "dedf42ddcddfcbeb3eda"
+  "h": "dedf42ddcddfcbeb3eda",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 185.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796050800000
+  },
+  "bi": {
+   "e": 185.3,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|ADA",
@@ -26591,13 +26922,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 855,
   "prev": "dedf42ddcddfcbeb3eda",
-  "h": "4d719e31a62215168661"
+  "h": "4d719e31a62215168661",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.1447,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796288400000
+  },
+  "bi": {
+   "e": 0.1447,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|SUI",
@@ -26614,13 +26958,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 856,
   "prev": "4d719e31a62215168661",
-  "h": "551353db9e5af17d11b3"
+  "h": "551353db9e5af17d11b3",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.6584,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 0.6584,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796148000000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|XAUT",
@@ -26660,13 +27017,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 858,
   "prev": "215b87e206225a4dd3a4",
-  "h": "b7ec26328556bb0437f5"
+  "h": "b7ec26328556bb0437f5",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 93.13,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796122800000
+  },
+  "bi": {
+   "e": 93.13,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796076000000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|LTC",
@@ -26775,13 +27145,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 863,
   "prev": "6779f12286514e1973be",
-  "h": "9e87af9927a3cf45d91b"
+  "h": "9e87af9927a3cf45d91b",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 60146.01,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 60146.01,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|ETH",
@@ -26798,13 +27181,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 864,
   "prev": "9e87af9927a3cf45d91b",
-  "h": "d4a8e8deeb74bbafd67f"
+  "h": "d4a8e8deeb74bbafd67f",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 1674.31,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796288400000
+  },
+  "bi": {
+   "e": 1674.31,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|BNB",
@@ -26821,13 +27217,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 865,
   "prev": "d4a8e8deeb74bbafd67f",
-  "h": "da398b72e2eecac0075b"
+  "h": "da398b72e2eecac0075b",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 567.73,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 567.73,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796281200000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|TRUMP",
@@ -26867,13 +27276,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 867,
   "prev": "a2fa06b41f39d4bae7d5",
-  "h": "93fffcb5e1587d647c23"
+  "h": "93fffcb5e1587d647c23",
+  "tx": 1796299200000,
+  "bm": {
+   "e": 0.9495,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796299200000
+  },
+  "bi": {
+   "e": 0.9495,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|SOL",
@@ -26890,13 +27312,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 868,
   "prev": "93fffcb5e1587d647c23",
-  "h": "f3c80a121b0d75dcb08e"
+  "h": "f3c80a121b0d75dcb08e",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 72.74,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796274000000
+  },
+  "bi": {
+   "e": 72.74,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796252400000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|SOXLB",
@@ -26959,13 +27394,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 871,
   "prev": "9cdc5e26e2417f411ee8",
-  "h": "85d4b6123acb617f1913"
+  "h": "85d4b6123acb617f1913",
+  "tx": 1796274000000,
+  "bm": {
+   "e": 0.05938,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796277600000
+  },
+  "bi": {
+   "e": 0.05938,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796252400000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|MUB",
@@ -27097,13 +27545,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 877,
   "prev": "3e57b7f5caf2eb32934f",
-  "h": "02fde1861052ab5aae18"
+  "h": "02fde1861052ab5aae18",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 0.6707,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796288400000
+  },
+  "bi": {
+   "e": 0.6707,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|TAO",
@@ -27143,13 +27604,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 879,
   "prev": "3fe299e0301e5f2377b0",
-  "h": "524f37dac36a51cb02d3"
+  "h": "524f37dac36a51cb02d3",
+  "tx": 1796284800000,
+  "bm": {
+   "e": 49.14,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796227200000
+  },
+  "bi": {
+   "e": 49.14,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796281200000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|MSTRB",
@@ -27166,13 +27640,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 880,
   "prev": "524f37dac36a51cb02d3",
-  "h": "27fcac0be118c89d7184"
+  "h": "27fcac0be118c89d7184",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 83.93,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796288400000
+  },
+  "bi": {
+   "e": 83.93,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|BCH",
@@ -27189,13 +27676,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 881,
   "prev": "27fcac0be118c89d7184",
-  "h": "f2f353ef8f32fec75365"
+  "h": "f2f353ef8f32fec75365",
+  "tx": 1796288400000,
+  "bm": {
+   "e": 215.3,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796281200000
+  },
+  "bi": {
+   "e": 215.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796274000000
+  }
  },
  {
   "id": "2026-12-02|Aturan Eliz|WLD",
@@ -27327,13 +27827,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 887,
   "prev": "00347f93e681f9093eab",
-  "h": "b55bde6317f16635c1b1"
+  "h": "b55bde6317f16635c1b1",
+  "tx": 1796310000000
  },
  {
   "id": "2026-12-03|Aturan Eliz|ZEC",
@@ -27695,13 +28196,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 903,
   "prev": "6eac834afe0b0cdaeafa",
-  "h": "040c8a3ee9faff8f471a"
+  "h": "040c8a3ee9faff8f471a",
+  "tx": 1796310000000
  },
  {
   "id": "2026-12-03|Aturan Eliz|SNDKB",

@@ -986,13 +986,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 28,
   "prev": "5781c4a717ba38a00ef7",
-  "h": "e7914e7ea12581036d84"
+  "h": "e7914e7ea12581036d84",
+  "tx": 1796299200000
  },
  {
   "id": "2026-11-29|Aturan Eliz|ASTER",
