@@ -33333,7 +33333,19 @@
   "seq": 921,
   "prev": "43349396fe730105a969",
   "h": "e4dd74db5e25a00b127c",
-  "tx": 1796299200000
+  "tx": 1796299200000,
+  "bm": {
+   "e": 59979.01,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796367600000
+  },
+  "bi": {
+   "e": 59979.01,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796288400000
+  }
  },
  {
   "id": "2026-11-28|Aturan Eliz|ETH",
@@ -35815,7 +35827,19 @@
   "seq": 1004,
   "prev": "2129d43edf0cf714187f",
   "h": "ed2d30ff40c354fb2c31",
-  "tx": 1796310000000
+  "tx": 1796310000000,
+  "bm": {
+   "e": 43.63,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796346000000
+  },
+  "bi": {
+   "e": 43.63,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796392800000
+  }
  },
  {
   "id": "2026-12-03|Aturan Eliz|ZEC",
@@ -36414,13 +36438,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Three Tap: 2 sentuhan lalu manipulasi di bawah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1028,
   "prev": "c9834b24277c87d31a0f",
-  "h": "ac8a77d63861ec244ec2"
+  "h": "ac8a77d63861ec244ec2",
+  "tx": 1796367600000
  },
  {
   "id": "2026-12-04|Aturan Eliz|ADA",
@@ -36506,13 +36531,14 @@
   "keyakinan": "",
   "alasan": "Fib 0.75 tren naik, RSI divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1032,
   "prev": "274f4fe6494ebed6b846",
-  "h": "4df18a18a3ff60d53768"
+  "h": "4df18a18a3ff60d53768",
+  "tx": 1796371200000
  },
  {
   "id": "2026-12-04|Aturan Eliz|LTC",
