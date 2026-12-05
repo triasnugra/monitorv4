@@ -1058,12 +1058,25 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 30,
   "prev": "740b3d3eea8e67cd1a8c",
-  "h": "2b7c6933edc011f15d4f"
+  "h": "2b7c6933edc011f15d4f",
+  "tx": 1796421600000,
+  "bm": {
+   "e": 1642.51,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796421600000
+  },
+  "bi": {
+   "e": 1642.51,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796288400000
+  }
  }
 ]

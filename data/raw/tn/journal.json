@@ -34892,13 +34892,26 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 971,
   "prev": "d3fb2f40823c731e770c",
-  "h": "0a9a6ed2d3df713cf6f5"
+  "h": "0a9a6ed2d3df713cf6f5",
+  "tx": 1796407200000,
+  "bm": {
+   "e": 0.2986,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796407200000
+  },
+  "bi": {
+   "e": 0.2986,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796090400000
+  }
  },
  {
   "id": "2026-11-30|Aturan Eliz|PUMP",
@@ -36445,7 +36458,19 @@
   "seq": 1028,
   "prev": "c9834b24277c87d31a0f",
   "h": "ac8a77d63861ec244ec2",
-  "tx": 1796367600000
+  "tx": 1796367600000,
+  "bm": {
+   "e": 67,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796392800000
+  },
+  "bi": {
+   "e": 67,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796407200000
+  }
  },
  {
   "id": "2026-12-04|Aturan Eliz|ADA",
@@ -36462,13 +36487,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Three Tap: 2 sentuhan lalu manipulasi di bawah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1029,
   "prev": "ac8a77d63861ec244ec2",
-  "h": "a35a09012fd46138499f"
+  "h": "a35a09012fd46138499f",
+  "tx": 1796396400000
  },
  {
   "id": "2026-12-04|Aturan Eliz|ZEC",
