@@ -36783,13 +36783,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, RSI divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1030,
   "prev": "a35a09012fd46138499f",
-  "h": "d6de93c9a4e27c567a8c"
+  "h": "d6de93c9a4e27c567a8c",
+  "tx": 1796504400000,
+  "bm": {
+   "e": 900.75,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796432400000
+  },
+  "bi": {
+   "e": 900.75,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796410800000
+  }
  },
  {
   "id": "2026-12-04|Aturan Eliz|XRP",
@@ -37502,13 +37515,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, RSI divergence, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1059,
   "prev": "cb94dd2d35a4d9127f15",
-  "h": "6b7438abfabfe91b0b7e"
+  "h": "6b7438abfabfe91b0b7e",
+  "tx": 1796504400000
  },
  {
   "id": "2026-12-05|Aturan Eliz|LTC",
