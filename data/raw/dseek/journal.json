@@ -1094,12 +1094,25 @@
   "keyakinan": "",
   "alasan": "Fib 0.75 tren turun, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 31,
   "prev": "2b7c6933edc011f15d4f",
-  "h": "ea0cf1e498a88fb9ad9a"
+  "h": "ea0cf1e498a88fb9ad9a",
+  "tx": 1796619600000,
+  "bm": {
+   "e": 0.001458,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796533200000
+  },
+  "bi": {
+   "e": 0.001458,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796533200000
+  }
  }
 ]
