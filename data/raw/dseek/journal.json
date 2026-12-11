@@ -1114,5 +1114,28 @@
    "R": 2,
    "tx": 1796533200000
   }
+ },
+ {
+  "id": "2026-12-11|Aturan Eliz|AAVE",
+  "waktu": "2026-12-11 01:53 UTC",
+  "t": 1796953999975,
+  "due": 1797558799975,
+  "agen": "Aturan Eliz",
+  "aset": "AAVE",
+  "arah": "SHORT",
+  "entry": 90.2,
+  "sl": 96.118,
+  "tp": 78.364,
+  "harga_awal": 90.16,
+  "keyakinan": "",
+  "alasan": "Wolf: breakout trendline gagal, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "1eea4198621d8ad0",
+  "fwd": 1,
+  "seq": 32,
+  "prev": "ea0cf1e498a88fb9ad9a",
+  "h": "9f88f1539a27f22b6d73"
  }
 ]

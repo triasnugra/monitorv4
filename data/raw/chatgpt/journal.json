@@ -30646,13 +30646,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 991,
   "prev": "cd4257c3fc02b7b1b8b6",
-  "h": "cfbdf443879d93bdca73"
+  "h": "cfbdf443879d93bdca73",
+  "tx": 1796932800000
  },
  {
   "id": "2026-12-07|Aturan Eliz|BCH",
@@ -30853,13 +30854,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "FOMC hari ini atau besok: berita memicu noise. Eliz tetap hanya trading bila ada trigger jelas.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1000,
   "prev": "2805dcef06d89879b4d4",
-  "h": "d46b7b4b3426f8865b66"
+  "h": "d46b7b4b3426f8865b66",
+  "tx": 1796907600000,
+  "bm": {
+   "e": 88.02,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796821200000
+  },
+  "bi": {
+   "e": 88.02,
+   "h": "TP",
+   "R": 2,
+   "tx": 1796828400000
+  }
  },
  {
   "id": "2026-12-09|Aturan Eliz|AVAX",
