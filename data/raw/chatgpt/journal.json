@@ -30439,13 +30439,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 982,
   "prev": "257314b53e8e131365b7",
-  "h": "925b2a2f6d75aa3d2edb"
+  "h": "925b2a2f6d75aa3d2edb",
+  "tx": 1797224896537,
+  "bm": {
+   "e": 0.05026,
+   "h": "kedaluwarsa",
+   "R": 0.653,
+   "tx": 1797224896537
+  },
+  "bi": {
+   "e": 0.05026,
+   "h": "SL",
+   "R": -1,
+   "tx": 1796940000000
+  }
  },
  {
   "id": "2026-12-07|Aturan Eliz|LTC",
