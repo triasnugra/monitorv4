@@ -31244,13 +31244,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1013,
   "prev": "5900f7545ca844688b02",
-  "h": "017d62ba2dda0a55bf84"
+  "h": "017d62ba2dda0a55bf84",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 270.88,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797364800000
+  },
+  "bi": {
+   "e": 270.88,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797523200000
+  }
  },
  {
   "id": "2026-12-12|Aturan Eliz|MSTRB",
@@ -31569,13 +31582,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1026,
   "prev": "8b50fc8029b2723aad2e",
-  "h": "45308d4b02a771ea7e7d"
+  "h": "45308d4b02a771ea7e7d",
+  "tx": 1797526800000,
+  "bm": {
+   "e": 0.002443,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797526800000
+  },
+  "bi": {
+   "e": 0.002443,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797285600000
+  }
  },
  {
   "id": "2026-12-13|Aturan Eliz|NEAR",
@@ -31924,7 +31950,19 @@
   "seq": 1040,
   "prev": "a217dea06d34791e2215",
   "h": "72377690e603e1ddfa39",
-  "tx": 1797505200000
+  "tx": 1797505200000,
+  "bm": {
+   "e": 120.43,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  },
+  "bi": {
+   "e": 120.43,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797530400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|NEAR",
@@ -32013,13 +32051,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1043,
   "prev": "eb7e4c2840878db14a19",
-  "h": "36b138945aedc65778c2"
+  "h": "36b138945aedc65778c2",
+  "tx": 1797519600000,
+  "bm": {
+   "e": 0.7467,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 0.7467,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797505200000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|BNB",

@@ -43980,13 +43980,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1218,
   "prev": "9afae8ead2b97e85fd8b",
-  "h": "8ebe3d2b8c5768821d21"
+  "h": "8ebe3d2b8c5768821d21",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 270.82,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797364800000
+  },
+  "bi": {
+   "e": 270.82,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797523200000
+  }
  },
  {
   "id": "2026-12-12|Aturan Eliz|SOXSB",
@@ -44452,13 +44465,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1234,
   "prev": "3fbb0974bff2d18633a1",
-  "h": "3fcaccf1cd6f15005716"
+  "h": "3fcaccf1cd6f15005716",
+  "tx": 1797526800000,
+  "bm": {
+   "e": 0.002471,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797526800000
+  },
+  "bi": {
+   "e": 0.002471,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797282000000
+  }
  },
  {
   "id": "2026-12-13|Aturan Eliz|ADA",
@@ -45547,13 +45573,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1272,
   "prev": "e7466d1fa5b01dde4d06",
-  "h": "3482afb7538599e8b342"
+  "h": "3482afb7538599e8b342",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 270.87,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797364800000
+  },
+  "bi": {
+   "e": 270.87,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797523200000
+  }
  },
  {
   "id": "2026-12-14|Aturan Eliz|AT",
@@ -46029,13 +46068,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1289,
   "prev": "4dfe2e7f9834ca86c9a4",
-  "h": "eb7844f29aaa9091bd3d"
+  "h": "eb7844f29aaa9091bd3d",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 268.83,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797379200000
+  },
+  "bi": {
+   "e": 268.83,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797519600000
+  }
  },
  {
   "id": "2026-12-15|Aturan Eliz|SUI",
@@ -46377,7 +46429,19 @@
   "seq": 1301,
   "prev": "67fa2740de933adee0fc",
   "h": "4a83f80917b87e3b9b4d",
-  "tx": 1797505200000
+  "tx": 1797505200000,
+  "bm": {
+   "e": 120.43,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  },
+  "bi": {
+   "e": 120.43,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797530400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ZEC",
@@ -46453,13 +46517,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1304,
   "prev": "b90fef8f29b2c2c3d59c",
-  "h": "81afe02a91ee2de47a88"
+  "h": "81afe02a91ee2de47a88",
+  "tx": 1797519600000,
+  "bm": {
+   "e": 0.7467,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 0.7467,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797505200000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|NEAR",
@@ -47556,12 +47633,25 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1348,
   "prev": "a5989517fc2c95d9ba00",
-  "h": "ab52c6115c30067a6205"
+  "h": "ab52c6115c30067a6205",
+  "tx": 1797519600000,
+  "bm": {
+   "e": 0.4811,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797519600000
+  },
+  "bi": {
+   "e": 0.4811,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797480000000
+  }
  }
 ]

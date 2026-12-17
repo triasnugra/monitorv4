@@ -1212,13 +1212,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 35,
   "prev": "83c2d4c381338ede8eff",
-  "h": "87170a2abcdad74e779b"
+  "h": "87170a2abcdad74e779b",
+  "tx": 1797505200000
  },
  {
   "id": "2026-12-17|Aturan Eliz|WLD",
