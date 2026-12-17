@@ -42167,13 +42167,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1172,
   "prev": "cce70b86e50ce56e4afd",
-  "h": "fa58a4c2d18269dbe687"
+  "h": "fa58a4c2d18269dbe687",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 271.41,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797364800000
+  },
+  "bi": {
+   "e": 271.41,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797530400000
+  }
  },
  {
   "id": "2026-12-12|Aturan Eliz|MSTRB",
@@ -42816,13 +42829,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1194,
   "prev": "df35c3332d708b45469a",
-  "h": "20d0eb7a4c8de6683b32"
+  "h": "20d0eb7a4c8de6683b32",
+  "tx": 1797526800000,
+  "bm": {
+   "e": 0.00247,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797526800000
+  },
+  "bi": {
+   "e": 0.00247,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797282000000
+  }
  },
  {
   "id": "2026-12-13|Aturan Eliz|BTC",
@@ -43590,13 +43616,26 @@
   "keyakinan": "",
   "alasan": "Three Tap: 2 sentuhan lalu manipulasi di bawah, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1222,
   "prev": "d1f479c75551677668c7",
-  "h": "eeda9c7b49cc37643f6c"
+  "h": "eeda9c7b49cc37643f6c",
+  "tx": 1797523200000,
+  "bm": {
+   "e": 268.28,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797379200000
+  },
+  "bi": {
+   "e": 268.28,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797516000000
+  }
  },
  {
   "id": "2026-12-15|Aturan Eliz|NBISB",
@@ -43892,7 +43931,19 @@
   "seq": 1232,
   "prev": "e0eb9ae13794f42b132c",
   "h": "520b4773a80036c77727",
-  "tx": 1797505200000
+  "tx": 1797505200000,
+  "bm": {
+   "e": 121.25,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  },
+  "bi": {
+   "e": 121.25,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797530400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ZEC",
@@ -44457,7 +44508,19 @@
   "seq": 1252,
   "prev": "7d8f9faa78683329b8c7",
   "h": "9db88e68038042dfed9f",
-  "tx": 1797505200000
+  "tx": 1797505200000,
+  "bm": {
+   "e": 121.25,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  },
+  "bi": {
+   "e": 121.25,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797530400000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|SOXLB",
