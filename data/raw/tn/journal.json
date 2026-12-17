@@ -44708,13 +44708,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1244,
   "prev": "f1c4bd1b3bbedd9d4291",
-  "h": "664dbdd879267847e707"
+  "h": "664dbdd879267847e707",
+  "tx": 1797508800000,
+  "bm": {
+   "e": 0.1021,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797177600000
+  },
+  "bi": {
+   "e": 0.1021,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797285600000
+  }
  },
  {
   "id": "2026-12-13|Aturan Eliz|EDEN",
@@ -45580,13 +45593,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1274,
   "prev": "b6acbb61a5a5639ed682",
-  "h": "140915c418a8af22fd3a"
+  "h": "140915c418a8af22fd3a",
+  "tx": 1797516000000,
+  "bm": {
+   "e": 0.2079,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797285600000
+  },
+  "bi": {
+   "e": 0.2079,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797267600000
+  }
  },
  {
   "id": "2026-12-14|Aturan Eliz|SKHYB",
@@ -46292,7 +46318,19 @@
   "seq": 1299,
   "prev": "7e98bdf8127dd87ec3a5",
   "h": "311aa2162ec8a2bea121",
-  "tx": 1797487200000
+  "tx": 1797487200000,
+  "bm": {
+   "e": 0.1223,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 0.1223,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|CFG",
@@ -46332,13 +46370,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1301,
   "prev": "67fa2740de933adee0fc",
-  "h": "4a83f80917b87e3b9b4d"
+  "h": "4a83f80917b87e3b9b4d",
+  "tx": 1797505200000
  },
  {
   "id": "2026-12-16|Aturan Eliz|ZEC",

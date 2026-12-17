@@ -31865,7 +31865,19 @@
   "seq": 1038,
   "prev": "725566e4b8de9d0715e4",
   "h": "1d9cd3ace1fc201c8260",
-  "tx": 1797487200000
+  "tx": 1797487200000,
+  "bm": {
+   "e": 0.1223,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 0.1223,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797498000000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|CFG",
@@ -31905,13 +31917,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1040,
   "prev": "a217dea06d34791e2215",
-  "h": "72377690e603e1ddfa39"
+  "h": "72377690e603e1ddfa39",
+  "tx": 1797505200000
  },
  {
   "id": "2026-12-16|Aturan Eliz|NEAR",

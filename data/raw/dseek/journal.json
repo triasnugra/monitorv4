@@ -1176,13 +1176,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 34,
   "prev": "e4796e57344cbebedca4",
-  "h": "83c2d4c381338ede8eff"
+  "h": "83c2d4c381338ede8eff",
+  "tx": 1797487200000,
+  "bm": {
+   "e": 0.1219,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 0.1219,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797494400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|NVDAB",
