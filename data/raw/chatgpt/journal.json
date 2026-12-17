@@ -31927,13 +31927,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, OBV divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1041,
   "prev": "72377690e603e1ddfa39",
-  "h": "b8cce6fec9425ef76884"
+  "h": "b8cce6fec9425ef76884",
+  "tx": 1797426000000,
+  "bm": {
+   "e": 2.334,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  },
+  "bi": {
+   "e": 2.334,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797426000000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ZEC",
