@@ -32432,7 +32432,19 @@
   "seq": 1057,
   "prev": "a27dfe2560eb85215ad6",
   "h": "a679c5e7f4c3a3c83249",
-  "tx": 1797602400000
+  "tx": 1797602400000,
+  "bm": {
+   "e": 0.04055,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797559200000
+  },
+  "bi": {
+   "e": 0.04055,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797606000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|WLD",
@@ -33336,12 +33348,13 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1096,
   "prev": "130027ad88ec2aeeb3c2",
-  "h": "f730a6cfe520307f8f9b"
+  "h": "f730a6cfe520307f8f9b",
+  "tx": 1797609600000
  }
 ]
