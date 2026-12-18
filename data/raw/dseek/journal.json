@@ -1130,13 +1130,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.39,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 32,
   "prev": "ea0cf1e498a88fb9ad9a",
-  "h": "9f88f1539a27f22b6d73"
+  "h": "9f88f1539a27f22b6d73",
+  "tx": 1797558799975,
+  "bm": {
+   "e": 90.4,
+   "h": "kedaluwarsa",
+   "R": -0.351,
+   "tx": 1797558799975
+  },
+  "bi": {
+   "e": 90.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|SOXLB",
