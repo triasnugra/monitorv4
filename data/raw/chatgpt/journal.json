@@ -32425,13 +32425,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1057,
   "prev": "a27dfe2560eb85215ad6",
-  "h": "a679c5e7f4c3a3c83249"
+  "h": "a679c5e7f4c3a3c83249",
+  "tx": 1797602400000
  },
  {
   "id": "2026-12-17|Aturan Eliz|WLD",

@@ -44558,13 +44558,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1246,
   "prev": "cfdd4a9c050f04437844",
-  "h": "db8c353cffa240bbcc52"
+  "h": "db8c353cffa240bbcc52",
+  "tx": 1797595200000
  },
  {
   "id": "2026-12-16|Aturan Eliz|PEPE",
@@ -45297,13 +45298,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1277,
   "prev": "3326dac6c88ce6fe07b8",
-  "h": "170beb27cafd65666ef2"
+  "h": "170beb27cafd65666ef2",
+  "tx": 1797595200000
  },
  {
   "id": "2026-12-17|Aturan Eliz|FRAX",

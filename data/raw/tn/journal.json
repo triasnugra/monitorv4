@@ -46874,13 +46874,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1315,
   "prev": "435904df5665c5d4d6df",
-  "h": "8447ec7a3973e773a40e"
+  "h": "8447ec7a3973e773a40e",
+  "tx": 1797595200000
  },
  {
   "id": "2026-12-16|Aturan Eliz|PEPE",
@@ -47127,13 +47128,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1326,
   "prev": "5433e50d4f8ab3386595",
-  "h": "ba2412172eda44c61061"
+  "h": "ba2412172eda44c61061",
+  "tx": 1797602400000,
+  "bm": {
+   "e": 0.04052,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797559200000
+  },
+  "bi": {
+   "e": 0.04052,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797606000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|TAO",
@@ -47554,13 +47568,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1344,
   "prev": "a0962e27a570ccf9a39c",
-  "h": "e928af8677f6939e134f"
+  "h": "e928af8677f6939e134f",
+  "tx": 1797595200000
  },
  {
   "id": "2026-12-17|Aturan Eliz|FRAX",
