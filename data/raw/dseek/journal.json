@@ -1166,13 +1166,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 33,
   "prev": "9f88f1539a27f22b6d73",
-  "h": "e4796e57344cbebedca4"
+  "h": "e4796e57344cbebedca4",
+  "tx": 1797656380706,
+  "bm": {
+   "e": 32.47,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797444000000
+  },
+  "bi": {
+   "e": 32.47,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797426000000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ADA",
