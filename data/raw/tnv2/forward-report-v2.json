@@ -1,9 +1,9 @@
 {
- "dibuat": "2026-12-18T22:20:41.324Z",
+ "dibuat": "2026-12-19T04:41:01.274Z",
  "chain": {
   "ok": true,
-  "n": 1312,
-  "head": "b9c76ac74bb363624a4b",
+  "n": 1346,
+  "head": "b268c0836ddb764cd5a6",
   "errors": []
  },
  "protocol": {

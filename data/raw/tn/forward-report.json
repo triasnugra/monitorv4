@@ -1,9 +1,9 @@
 {
- "dibuat": "2026-12-18T23:47:26.058Z",
+ "dibuat": "2026-12-19T04:36:51.960Z",
  "chain": {
   "ok": true,
-  "n": 1379,
-  "head": "0d98a47d5a8ea2634f58",
+  "n": 1413,
+  "head": "8d27e1203977c5e74350",
   "errors": []
  },
  "protocol": {
@@ -15,17 +15,17 @@
  "locked": true,
  "peek": false,
  "counts": {
-  "tercatat_sesuai_protokol": 516,
-  "selesai": 473,
-  "menunggu": 43,
-  "terisi": 288,
+  "tercatat_sesuai_protokol": 524,
+  "selesai": 475,
+  "menunggu": 49,
+  "terisi": 290,
   "minggu_berbeda": 10,
   "diabaikan_mesin_lain": 0,
-  "dilewati_dedupe": 863
+  "dilewati_dedupe": 889
  },
  "progress": {
   "trade_terisi": [
-   288,
+   290,
    150
   ],
   "minggu": [
