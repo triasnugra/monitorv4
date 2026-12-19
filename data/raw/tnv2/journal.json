@@ -43696,13 +43696,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1217,
   "prev": "1590eb7e822cc036f147",
-  "h": "9bf42d541bcdc4f5deff"
+  "h": "9bf42d541bcdc4f5deff",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-15|Aturan Eliz|MIRA",
@@ -43742,13 +43743,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1219,
   "prev": "149f77f3b4ca563b0bed",
-  "h": "5dcf5967c7b956741c38"
+  "h": "5dcf5967c7b956741c38",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-15|Aturan Eliz|AAVE",
@@ -43765,13 +43767,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1220,
   "prev": "5dcf5967c7b956741c38",
-  "h": "637afe5437ad93a897a7"
+  "h": "637afe5437ad93a897a7",
+  "tx": 1797627600000,
+  "bm": {
+   "e": 86.68,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797469200000
+  },
+  "bi": {
+   "e": 86.68,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797433200000
+  }
  },
  {
   "id": "2026-12-15|Aturan Eliz|SUI",
@@ -43991,13 +44006,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "cdaa11430a4b55e8",
   "fwd": 1,
   "seq": 1227,
   "prev": "a2c6dcbb5d94630b06ab",
-  "h": "10767ccbd7c476d85a5e"
+  "h": "10767ccbd7c476d85a5e",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-16|Aturan Eliz|SOXLB",
@@ -44440,13 +44456,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1242,
   "prev": "dc0412b29fa8852febb3",
-  "h": "8a6484feed6eec8e3fa0"
+  "h": "8a6484feed6eec8e3fa0",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-16|Aturan Eliz|PUMP",
@@ -44499,13 +44516,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1244,
   "prev": "cffa00b0a0b141894825",
-  "h": "c0d7de9ceb570ea593a8"
+  "h": "c0d7de9ceb570ea593a8",
+  "tx": 1797613200000,
+  "bm": {
+   "e": 87.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797480000000
+  },
+  "bi": {
+   "e": 87.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ETH",
@@ -44565,7 +44595,19 @@
   "seq": 1246,
   "prev": "cfdd4a9c050f04437844",
   "h": "db8c353cffa240bbcc52",
-  "tx": 1797595200000
+  "tx": 1797595200000,
+  "bm": {
+   "e": 150.07,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797624000000
+  },
+  "bi": {
+   "e": 150.07,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797436800000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|PEPE",
@@ -44871,13 +44913,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, breakdown ber-close, retest, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1259,
   "prev": "68ae334d0ddac7f842e4",
-  "h": "107e3b73d527e14b5783"
+  "h": "107e3b73d527e14b5783",
+  "tx": 1797602400000,
+  "bm": {
+   "e": 0.0404,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797559200000
+  },
+  "bi": {
+   "e": 0.0404,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797606000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|TAO",
@@ -45022,13 +45077,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1265,
   "prev": "925ad9efee1cf89c99fe",
-  "h": "95985809284b3eb9881f"
+  "h": "95985809284b3eb9881f",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-17|Aturan Eliz|SNDKB",
@@ -45183,13 +45239,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1272,
   "prev": "3eb3a3e04967dd3fdc48",
-  "h": "4da74e8617d84988d74c"
+  "h": "4da74e8617d84988d74c",
+  "tx": 1797609600000,
+  "bm": {
+   "e": 89.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797487200000
+  },
+  "bi": {
+   "e": 89.4,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797516000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|BTC",
@@ -45943,13 +46012,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1305,
   "prev": "e2ab00c1679874a8884b",
-  "h": "e29e5bd767f5dfdae634"
+  "h": "e29e5bd767f5dfdae634",
+  "tx": 1797609600000
  },
  {
   "id": "2026-12-18|Aturan Eliz|BTC",

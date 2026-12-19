@@ -46035,13 +46035,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1287,
   "prev": "45cdc1e69fc7e9f46996",
-  "h": "bb954558eac1eca54a01"
+  "h": "bb954558eac1eca54a01",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-15|Aturan Eliz|MIRA",
@@ -46140,13 +46141,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1291,
   "prev": "4aac9c77e7fc59d051c6",
-  "h": "c3c29a0f84eeb453ee4a"
+  "h": "c3c29a0f84eeb453ee4a",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-15|Aturan Eliz|NBISB",
@@ -46199,13 +46201,26 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1293,
   "prev": "94d080b93a87fbd89167",
-  "h": "7f9a998e0a406d20eca8"
+  "h": "7f9a998e0a406d20eca8",
+  "tx": 1797627600000,
+  "bm": {
+   "e": 87.42,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797476400000
+  },
+  "bi": {
+   "e": 87.42,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797411600000
+  }
  },
  {
   "id": "2026-12-15|Aturan Eliz|TAO",
@@ -46720,13 +46735,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1310,
   "prev": "b3203a567cac67a1b15e",
-  "h": "b96e83d206b280faef7d"
+  "h": "b96e83d206b280faef7d",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-16|Aturan Eliz|LINK",
@@ -46894,7 +46910,19 @@
   "seq": 1315,
   "prev": "435904df5665c5d4d6df",
   "h": "8447ec7a3973e773a40e",
-  "tx": 1797595200000
+  "tx": 1797595200000,
+  "bm": {
+   "e": 149.91,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797624000000
+  },
+  "bi": {
+   "e": 149.91,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797436800000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|PEPE",
@@ -47305,13 +47333,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1332,
   "prev": "a7f4ea7a74c405f12b72",
-  "h": "cadecfd63bc2f60f8edc"
+  "h": "cadecfd63bc2f60f8edc",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-17|Aturan Eliz|SNDKB",

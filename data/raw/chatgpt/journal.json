@@ -32251,13 +32251,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1050,
   "prev": "f037242b70790df1ae58",
-  "h": "4aa60ae1d83daa08a028"
+  "h": "4aa60ae1d83daa08a028",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-16|Aturan Eliz|PUMP",
@@ -32612,13 +32613,14 @@
   "keyakinan": "",
   "alasan": "Wolf: breakout trendline gagal, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1064,
   "prev": "f8a1edd00ffda8049837",
-  "h": "d3007d4565c71d3d0a0f"
+  "h": "d3007d4565c71d3d0a0f",
+  "tx": 1797627600000
  },
  {
   "id": "2026-12-17|Aturan Eliz|LTC",
