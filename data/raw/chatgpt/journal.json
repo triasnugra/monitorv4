@@ -31833,13 +31833,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1033,
   "prev": "1d5a69c2fcee46ca9b32",
-  "h": "e16957b428fefbe3cd74"
+  "h": "e16957b428fefbe3cd74",
+  "tx": 1797670800000,
+  "bm": {
+   "e": 0.5881,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797285600000
+  },
+  "bi": {
+   "e": 0.5881,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797264000000
+  }
  },
  {
   "id": "2026-12-13|Aturan Eliz|PORTO",

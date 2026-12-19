@@ -1,5 +1,5 @@
 {
- "dibuat": "2026-12-19T04:41:01.265Z",
+ "dibuat": "2026-12-19T11:45:49.575Z",
  "chain": {
   "ok": true,
   "n": 1346,
@@ -16,16 +16,16 @@
  "peek": false,
  "counts": {
   "tercatat_sesuai_protokol": 499,
-  "selesai": 452,
-  "menunggu": 47,
-  "terisi": 271,
+  "selesai": 461,
+  "menunggu": 38,
+  "terisi": 272,
   "minggu_berbeda": 10,
   "diabaikan_mesin_lain": 0,
   "dilewati_dedupe": 800
  },
  "progress": {
   "trade_terisi": [
-   271,
+   272,
    150
   ],
   "minggu": [
