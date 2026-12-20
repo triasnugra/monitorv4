@@ -1274,13 +1274,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 36,
   "prev": "87170a2abcdad74e779b",
-  "h": "03e223c2f0906ae65429"
+  "h": "03e223c2f0906ae65429",
+  "tx": 1797736210219,
+  "bm": {
+   "e": 0.194,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797501600000
+  },
+  "bi": {
+   "e": 0.194,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797487200000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|ADA",
@@ -1297,13 +1310,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 37,
   "prev": "03e223c2f0906ae65429",
-  "h": "52b2ec01f31b1106b277"
+  "h": "52b2ec01f31b1106b277",
+  "tx": 1797736210364,
+  "bm": {
+   "e": 0.1216,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797505200000
+  },
+  "bi": {
+   "e": 0.1216,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797487200000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|ZEC",

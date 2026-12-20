@@ -47971,13 +47971,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1372,
   "prev": "55183e6fe3cacfb5daa9",
-  "h": "f32cd54fd6b1d7e17c62"
+  "h": "f32cd54fd6b1d7e17c62",
+  "tx": 1797753000000,
+  "bm": {
+   "e": 0.3003,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797753600000
+  },
+  "bi": {
+   "e": 0.3003,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797753600000
+  }
  },
  {
   "id": "2026-12-20|Aturan Eliz|PEPE",
