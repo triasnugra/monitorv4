@@ -48088,13 +48088,26 @@
   "keyakinan": "",
   "alasan": "deviasi atas gagal bertahan",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1345,
   "prev": "e928af8677f6939e134f",
-  "h": "96066cd7c69c10b1b2f5"
+  "h": "96066cd7c69c10b1b2f5",
+  "tx": 1797832800000,
+  "bm": {
+   "e": 0.2858,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797501600000
+  },
+  "bi": {
+   "e": 0.2858,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797512400000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|CFX",
