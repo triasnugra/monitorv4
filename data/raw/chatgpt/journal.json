@@ -34482,13 +34482,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1139,
   "prev": "7958e2781d806f4b5fad",
-  "h": "6baf2aa99ae770c59bc3"
+  "h": "6baf2aa99ae770c59bc3",
+  "tx": 1797847200000,
+  "bm": {
+   "e": 182.1,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797771600000
+  },
+  "bi": {
+   "e": 182.1,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797847200000
+  }
  },
  {
   "id": "2026-12-20|Aturan Eliz|ARB",

@@ -46545,13 +46545,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1310,
   "prev": "c7b2e2e84b0ba4c66ccc",
-  "h": "34dba3fea1d26ebb4cd1"
+  "h": "34dba3fea1d26ebb4cd1",
+  "tx": 1797861600000
  },
  {
   "id": "2026-12-18|Aturan Eliz|EGLD",
@@ -47386,13 +47387,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1346,
   "prev": "fae872ad1355cc8cce9d",
-  "h": "b268c0836ddb764cd5a6"
+  "h": "b268c0836ddb764cd5a6",
+  "tx": 1797861600000
  },
  {
   "id": "2026-12-20|Aturan Eliz|XRP",
@@ -48161,13 +48163,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1378,
   "prev": "42f766791329d49e87b9",
-  "h": "0e9ce87f46980422d92f"
+  "h": "0e9ce87f46980422d92f",
+  "tx": 1797861600000
  },
  {
   "id": "2026-12-20|Aturan Eliz|AAVE",
