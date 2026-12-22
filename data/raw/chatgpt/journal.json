@@ -32660,13 +32660,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, OBV divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1061,
   "prev": "a14889845f2a58543e70",
-  "h": "546af0d40a1971763e49"
+  "h": "546af0d40a1971763e49",
+  "tx": 1797915600000,
+  "bm": {
+   "e": 2.273,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797915600000
+  },
+  "bi": {
+   "e": 2.273,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797642000000
+  }
  },
  {
   "id": "2026-12-17|Aturan Eliz|BNB",
@@ -34955,13 +34968,14 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1159,
   "prev": "fab3bd9b20c021b65e02",
-  "h": "d1138802b6fce782e835"
+  "h": "d1138802b6fce782e835",
+  "tx": 1797915600000
  },
  {
   "id": "2026-12-21|Aturan Eliz|ONDO",
