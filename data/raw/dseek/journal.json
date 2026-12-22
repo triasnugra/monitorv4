@@ -1353,5 +1353,28 @@
   "seq": 38,
   "prev": "52b2ec01f31b1106b277",
   "h": "5d767685b11341b438a0"
+ },
+ {
+  "id": "2026-12-22|Aturan Eliz|XRP",
+  "waktu": "2026-12-22 03:10 UTC",
+  "t": 1797909048284,
+  "due": 1798513848284,
+  "agen": "Aturan Eliz",
+  "aset": "XRP",
+  "arah": "LONG",
+  "entry": 0.7336,
+  "sl": 0.71159,
+  "tp": 0.77762,
+  "harga_awal": 0.7544,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "1eea4198621d8ad0",
+  "fwd": 1,
+  "seq": 39,
+  "prev": "5d767685b11341b438a0",
+  "h": "fb3e758d0521070f9bb8"
  }
 ]
