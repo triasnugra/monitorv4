@@ -31954,13 +31954,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1036,
   "prev": "d8e78372e15503d05d03",
-  "h": "85406dbfc7c571c14790"
+  "h": "85406dbfc7c571c14790",
+  "tx": 1798000083295,
+  "bm": {
+   "e": 32.01,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797429600000
+  },
+  "bi": {
+   "e": 32.01,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797422400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|TRUMP",
@@ -32239,13 +32252,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.55,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1045,
   "prev": "cd6561c94bc4dfc0cc57",
-  "h": "2ba5e5e1bfffeea900a4"
+  "h": "2ba5e5e1bfffeea900a4",
+  "tx": 1798000083296,
+  "bm": {
+   "e": 0.2805,
+   "h": "kedaluwarsa",
+   "R": -0.406,
+   "tx": 1798000083296
+  },
+  "bi": {
+   "e": 0.2805,
+   "h": "kedaluwarsa",
+   "R": 0.406,
+   "tx": 1798000083296
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|ENA",
@@ -32321,13 +32347,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1048,
   "prev": "cc6d41877cafcbc7df0d",
-  "h": "d51421ea28fd314fa9b2"
+  "h": "d51421ea28fd314fa9b2",
+  "tx": 1798000083296,
+  "bm": {
+   "e": 151.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797433200000
+  },
+  "bi": {
+   "e": 151.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797476400000
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|LINK",
@@ -32387,7 +32426,19 @@
   "seq": 1050,
   "prev": "f037242b70790df1ae58",
   "h": "4aa60ae1d83daa08a028",
-  "tx": 1797627600000
+  "tx": 1797627600000,
+  "bm": {
+   "e": 0.5387,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797613200000
+  },
+  "bi": {
+   "e": 0.5387,
+   "h": "kedaluwarsa",
+   "R": 0.401,
+   "tx": 1798000083296
+  }
  },
  {
   "id": "2026-12-16|Aturan Eliz|PUMP",
