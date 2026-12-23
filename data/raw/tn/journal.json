@@ -52426,13 +52426,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1506,
   "prev": "88b3c3accf6a433438bd",
-  "h": "0c1459e63b07cc9fdf72"
+  "h": "0c1459e63b07cc9fdf72",
+  "tx": 1798037220000,
+  "bm": {
+   "e": 0.00694,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797994500000
+  },
+  "bi": {
+   "e": 0.00694,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798005600000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|ENA",
