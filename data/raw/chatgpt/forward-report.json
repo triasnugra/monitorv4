@@ -1,9 +1,9 @@
 {
- "dibuat": "2026-12-22T22:15:11.811Z",
+ "dibuat": "2026-12-23T02:40:13.581Z",
  "chain": {
   "ok": true,
-  "n": 1179,
-  "head": "79e19d8a36e4c0ff51ed",
+  "n": 1201,
+  "head": "0fce608609d9012cd9e3",
   "errors": []
  },
  "protocol": {
@@ -20,7 +20,7 @@
   "menunggu": 0,
   "terisi": 87,
   "minggu_berbeda": 3,
-  "diabaikan_mesin_lain": 357,
+  "diabaikan_mesin_lain": 363,
   "dilewati_dedupe": 160
  },
  "progress": {
