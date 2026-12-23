@@ -33621,13 +33621,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1101,
   "prev": "b814bd9869cd589e6b4c",
-  "h": "cbfd442dc5c82516b6be"
+  "h": "cbfd442dc5c82516b6be",
+  "tx": 1797962400000,
+  "bm": {
+   "e": 681.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797894000000
+  },
+  "bi": {
+   "e": 681.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-19|Aturan Eliz|DOGE",

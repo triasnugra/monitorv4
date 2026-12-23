@@ -1346,13 +1346,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 38,
   "prev": "52b2ec01f31b1106b277",
-  "h": "5d767685b11341b438a0"
+  "h": "5d767685b11341b438a0",
+  "tx": 1797973200000
  },
  {
   "id": "2026-12-22|Aturan Eliz|XRP",

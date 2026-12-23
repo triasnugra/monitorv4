@@ -45800,13 +45800,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1275,
   "prev": "f8f062c5833f57c9feb0",
-  "h": "51baf60d96a97662c0aa"
+  "h": "51baf60d96a97662c0aa",
+  "tx": 1797973200000
  },
  {
   "id": "2026-12-17|Aturan Eliz|PEPE",
@@ -46589,13 +46590,14 @@
   "keyakinan": "",
   "alasan": "breakdown ber-close, retest",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1307,
   "prev": "f42159b042513675ff34",
-  "h": "8f54e754dd3da4ab1444"
+  "h": "8f54e754dd3da4ab1444",
+  "tx": 1797973200000
  },
  {
   "id": "2026-12-18|Aturan Eliz|ENA",
@@ -46820,13 +46822,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1317,
   "prev": "daf3d335ee3bdbf300a6",
-  "h": "e7d65628ec5df30858fc"
+  "h": "e7d65628ec5df30858fc",
+  "tx": 1797962400000,
+  "bm": {
+   "e": 685.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797883200000
+  },
+  "bi": {
+   "e": 685.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-19|Aturan Eliz|DOGE",
@@ -47688,13 +47703,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1353,
   "prev": "6862301e892de45334ba",
-  "h": "91595b1d64a915949d25"
+  "h": "91595b1d64a915949d25",
+  "tx": 1797962400000,
+  "bm": {
+   "e": 669.6,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797771600000
+  },
+  "bi": {
+   "e": 669.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797771600000
+  }
  },
  {
   "id": "2026-12-20|Aturan Eliz|SOL",
@@ -48072,13 +48100,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1368,
   "prev": "d3024898b70877cbb8ea",
-  "h": "b6a355798f39857f56bd"
+  "h": "b6a355798f39857f56bd",
+  "tx": 1797973200000,
+  "bm": {
+   "e": 0.04807,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797804000000
+  },
+  "bi": {
+   "e": 0.04807,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797858000000
+  }
  },
  {
   "id": "2026-12-20|Aturan Eliz|AVAX",
@@ -48549,13 +48590,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1387,
   "prev": "853cabe49acb47c602e0",
-  "h": "e6d42d219b7702451251"
+  "h": "e6d42d219b7702451251",
+  "tx": 1797966000000,
+  "bm": {
+   "e": 658.5,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797861600000
+  },
+  "bi": {
+   "e": 658.5,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797865200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|DOGE",
@@ -48884,13 +48938,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1401,
   "prev": "42cda4af8f93ff6ed536",
-  "h": "d076910f68999e1fc6eb"
+  "h": "d076910f68999e1fc6eb",
+  "tx": 1797973200000,
+  "bm": {
+   "e": 0.04671,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797858000000
+  },
+  "bi": {
+   "e": 0.04671,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797955200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|EGLD",
