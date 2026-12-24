@@ -50481,13 +50481,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1448,
   "prev": "467afeb6f9ad24987741",
-  "h": "03510a517b28c8b9f595"
+  "h": "03510a517b28c8b9f595",
+  "tx": 1798124400000,
+  "bm": {
+   "e": 5.714,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798124400000
+  },
+  "bi": {
+   "e": 5.714,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798092000000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|AAVE",
@@ -50504,13 +50517,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1449,
   "prev": "03510a517b28c8b9f595",
-  "h": "817c2127626e343a6320"
+  "h": "817c2127626e343a6320",
+  "tx": 1798124400000,
+  "bm": {
+   "e": 89.89,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798124400000
+  },
+  "bi": {
+   "e": 89.89,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798056000000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|BTC",
@@ -50869,7 +50895,19 @@
   "seq": 1464,
   "prev": "c871676d4b3184f2d2eb",
   "h": "efb5c05f68f612576c0d",
-  "tx": 1798099200000
+  "tx": 1798099200000,
+  "bm": {
+   "e": 0.002749,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798095600000
+  },
+  "bi": {
+   "e": 0.002749,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798106400000
+  }
  },
  {
   "id": "2026-12-24|Aturan Eliz|WLD",
