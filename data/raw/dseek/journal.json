@@ -1382,12 +1382,25 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 39,
   "prev": "5d767685b11341b438a0",
-  "h": "fb3e758d0521070f9bb8"
+  "h": "fb3e758d0521070f9bb8",
+  "tx": 1798168248284,
+  "bm": {
+   "e": 0.7546,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797976800000
+  },
+  "bi": {
+   "e": 0.7546,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  }
 ]
