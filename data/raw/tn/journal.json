@@ -53519,13 +53519,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1540,
   "prev": "7d0b9e7a56dda145ba7f",
-  "h": "67baa34a082b442075d6"
+  "h": "67baa34a082b442075d6",
+  "tx": 1798131600000
  },
  {
   "id": "2026-12-24|Aturan Eliz|DIA",
