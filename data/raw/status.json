@@ -1,74 +1,74 @@
 {
- "generatedAt": "2026-12-26T06:39:24.385Z",
+ "generatedAt": "2026-12-26T13:43:11.964Z",
  "mesin": {
   "tn": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-26T06:39:24.385Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 1641,
    "sha": "1e968789e017f516",
    "shrink": null
   },
   "tnv2": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-26T06:39:24.385Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 1574,
    "sha": "49514db3de450bd0",
    "shrink": null
   },
   "tnv2c2": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-26T06:39:24.385Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 349,
    "sha": "9a1f1f888dc97c8b",
    "shrink": null
   },
   "dseek": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-25T15:11:36.941Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 39,
    "sha": "9bc99c310fa1be19",
    "shrink": null
   },
   "chatgpt": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-26T06:39:24.385Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 1290,
    "sha": "29e430870b6377f1",
    "shrink": null
   },
   "crypto": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": true,
    "changedAt": "2026-12-26T06:39:24.385Z",
    "ok": true,
    "error": null,
-   "fetchedAt": "2026-12-26T06:39:24.385Z",
+   "fetchedAt": "2026-12-26T13:43:11.964Z",
    "rows": 1619,
    "sha": "862f09696e48742f",
    "shrink": null
   },
   "grox": {
-   "lastAttemptAt": "2026-12-26T06:39:24.385Z",
+   "lastAttemptAt": "2026-12-26T13:43:11.964Z",
    "aktif": false,
    "ok": false,
    "error": "tidak tersedia (lihat halaman Aturan)"
