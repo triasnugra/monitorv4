@@ -56857,13 +56857,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1636,
   "prev": "4b07da63151dd44f4ed3",
-  "h": "6550eb417bdfc0c4f426"
+  "h": "6550eb417bdfc0c4f426",
+  "tx": 1798376400000
  },
  {
   "id": "2026-12-27|Aturan Eliz|STRK",
