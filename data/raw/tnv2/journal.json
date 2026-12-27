@@ -52181,7 +52181,19 @@
   "seq": 1472,
   "prev": "bf9d48e1b7f8caed37d5",
   "h": "36e16d953a002d57789d",
-  "tx": 1798131600000
+  "tx": 1798131600000,
+  "bm": {
+   "e": 0.0078,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798128000000
+  },
+  "bi": {
+   "e": 0.0078,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798394400000
+  }
  },
  {
   "id": "2026-12-24|Aturan Eliz|DIA",
@@ -54272,13 +54284,14 @@
   "keyakinan": "",
   "alasan": "deviasi atas gagal bertahan, sweep Monday High lalu reclaim, Fib 0.75 tren turun, searah tren",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1562,
   "prev": "5b4116a59fbb208158ce",
-  "h": "49d02a5520c2240273ab"
+  "h": "49d02a5520c2240273ab",
+  "tx": 1798398000000
  },
  {
   "id": "2026-12-27|Aturan Eliz|BIGTIME",
