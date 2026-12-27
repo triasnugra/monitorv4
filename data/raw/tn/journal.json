@@ -55262,13 +55262,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1583,
   "prev": "36c52d1ae5a11ab8b1b6",
-  "h": "2a44f9397bb637b6825a"
+  "h": "2a44f9397bb637b6825a",
+  "tx": 1798308000000,
+  "bm": {
+   "e": 168.6,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798246800000
+  },
+  "bi": {
+   "e": 168.6,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798311600000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|BTC",

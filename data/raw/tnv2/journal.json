@@ -52827,13 +52827,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1515,
   "prev": "ec7229e70f634bb4fbb9",
-  "h": "c0e652d0b5b76f16137a"
+  "h": "c0e652d0b5b76f16137a",
+  "tx": 1798308000000,
+  "bm": {
+   "e": 168.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798246800000
+  },
+  "bi": {
+   "e": 168.3,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798311600000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|AAVE",
