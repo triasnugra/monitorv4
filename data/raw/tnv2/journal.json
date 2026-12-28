@@ -52778,13 +52778,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1483,
   "prev": "3d0e000d7778db330e2e",
-  "h": "997f929deac923b18371"
+  "h": "997f929deac923b18371",
+  "tx": 1798441200000,
+  "bm": {
+   "e": 5.844,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798412400000
+  },
+  "bi": {
+   "e": 5.844,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798124400000
+  }
  },
  {
   "id": "2026-12-24|Aturan Eliz|AAVE",
@@ -53599,13 +53612,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1517,
   "prev": "77338bedb9568d45e59d",
-  "h": "af5d2bf42fa9632267e2"
+  "h": "af5d2bf42fa9632267e2",
+  "tx": 1798441200000,
+  "bm": {
+   "e": 5.952,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798254000000
+  },
+  "bi": {
+   "e": 5.952,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798430400000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|BTC",
@@ -53760,13 +53786,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1524,
   "prev": "de33770bb92c1782be22",
-  "h": "734716425a3f91b2f693"
+  "h": "734716425a3f91b2f693",
+  "tx": 1798441200000
  },
  {
   "id": "2026-12-25|Aturan Eliz|XAUT",
@@ -55362,13 +55389,14 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1593,
   "prev": "268d34906885c9c8c2e1",
-  "h": "752eca18a6e88685bc88"
+  "h": "752eca18a6e88685bc88",
+  "tx": 1798437600000
  },
  {
   "id": "2026-12-28|Aturan Eliz|ENA",
