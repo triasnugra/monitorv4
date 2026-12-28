@@ -49928,13 +49928,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1380,
   "prev": "2c5b015c89c7ffbfb1b9",
-  "h": "be9cd69a19a38f65417d"
+  "h": "be9cd69a19a38f65417d",
+  "tx": 1798433796402,
+  "bm": {
+   "e": 0.7671,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797883200000
+  },
+  "bi": {
+   "e": 0.7671,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797976800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|RESOLV",
@@ -49987,13 +50000,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1382,
   "prev": "26c940efb0720937fcfb",
-  "h": "fb76c8b52c3a563ea1af"
+  "h": "fb76c8b52c3a563ea1af",
+  "tx": 1798433796403,
+  "bm": {
+   "e": 45.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797854400000
+  },
+  "bi": {
+   "e": 45.3,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797843600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|WLD",
@@ -50010,13 +50036,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1383,
   "prev": "fb76c8b52c3a563ea1af",
-  "h": "7e37d1de440ad8454cd9"
+  "h": "7e37d1de440ad8454cd9",
+  "tx": 1798433796403,
+  "bm": {
+   "e": 0.2419,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797850800000
+  },
+  "bi": {
+   "e": 0.2419,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797868800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ADA",
@@ -50033,13 +50072,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1384,
   "prev": "7e37d1de440ad8454cd9",
-  "h": "bdcbbeffcaa850aace0c"
+  "h": "bdcbbeffcaa850aace0c",
+  "tx": 1798433796403,
+  "bm": {
+   "e": 0.1308,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797847200000
+  },
+  "bi": {
+   "e": 0.1308,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797915600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|SUI",
@@ -50056,13 +50108,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1385,
   "prev": "bdcbbeffcaa850aace0c",
-  "h": "c05f7870ee3c32d627b5"
+  "h": "c05f7870ee3c32d627b5",
+  "tx": 1798433796403,
+  "bm": {
+   "e": 0.5835,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797854400000
+  },
+  "bi": {
+   "e": 0.5835,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797915600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|SOL",
@@ -50079,13 +50144,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1386,
   "prev": "c05f7870ee3c32d627b5",
-  "h": "853cabe49acb47c602e0"
+  "h": "853cabe49acb47c602e0",
+  "tx": 1798433796403,
+  "bm": {
+   "e": 59.11,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797861600000
+  },
+  "bi": {
+   "e": 59.11,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ZEC",
@@ -50138,13 +50216,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1388,
   "prev": "e6d42d219b7702451251",
-  "h": "6e592064844ff8a8390a"
+  "h": "6e592064844ff8a8390a",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 0.04817,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797919200000
+  },
+  "bi": {
+   "e": 0.04817,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797969600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|FET",
@@ -50161,13 +50252,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1389,
   "prev": "6e592064844ff8a8390a",
-  "h": "183aa4ee140563cab81a"
+  "h": "183aa4ee140563cab81a",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 0.0797,
+   "h": "kedaluwarsa",
+   "R": 0.64,
+   "tx": 1798433796404
+  },
+  "bi": {
+   "e": 0.0797,
+   "h": "kedaluwarsa",
+   "R": -0.64,
+   "tx": 1798433796404
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|NVDAB",
@@ -50184,13 +50288,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1390,
   "prev": "183aa4ee140563cab81a",
-  "h": "4ff5179765f6ead78635"
+  "h": "4ff5179765f6ead78635",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 142.69,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797912000000
+  },
+  "bi": {
+   "e": 142.69,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797843600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|LINK",
@@ -50207,13 +50324,26 @@
   "keyakinan": "",
   "alasan": "deviasi bawah lalu recovery, sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1391,
   "prev": "4ff5179765f6ead78635",
-  "h": "8d4a01d710bed5db4ba8"
+  "h": "8d4a01d710bed5db4ba8",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 7.798,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797883200000
+  },
+  "bi": {
+   "e": 7.798,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797976800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ARB",
@@ -50230,13 +50360,26 @@
   "keyakinan": "",
   "alasan": "Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.44,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1392,
   "prev": "8d4a01d710bed5db4ba8",
-  "h": "215db22b82ce08f0e5c5"
+  "h": "215db22b82ce08f0e5c5",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 0.1091,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797915600000
+  },
+  "bi": {
+   "e": 0.1091,
+   "h": "kedaluwarsa",
+   "R": 1.284,
+   "tx": 1798433796404
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|BTC",
@@ -50253,13 +50396,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1393,
   "prev": "215db22b82ce08f0e5c5",
-  "h": "628623c8ab5319ffa5a8"
+  "h": "628623c8ab5319ffa5a8",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 45593.46,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797973200000
+  },
+  "bi": {
+   "e": 45593.46,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797969600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ETH",
@@ -50276,13 +50432,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1394,
   "prev": "628623c8ab5319ffa5a8",
-  "h": "6cf56dfcc2c32b2ac27a"
+  "h": "6cf56dfcc2c32b2ac27a",
+  "tx": 1798433796404,
+  "bm": {
+   "e": 1506.76,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797883200000
+  },
+  "bi": {
+   "e": 1506.76,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|NEAR",
@@ -50335,13 +50504,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1396,
   "prev": "9c589cd37e64d11dd205",
-  "h": "a30bfdf9e37d646b6518"
+  "h": "a30bfdf9e37d646b6518",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 445.4,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797976800000
+  },
+  "bi": {
+   "e": 445.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ONDO",
@@ -50358,13 +50540,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1397,
   "prev": "a30bfdf9e37d646b6518",
-  "h": "6fc441fd890574e600fc"
+  "h": "6fc441fd890574e600fc",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.1889,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797858000000
+  },
+  "bi": {
+   "e": 0.1889,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797843600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|UNI",
@@ -50381,13 +50576,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1398,
   "prev": "6fc441fd890574e600fc",
-  "h": "c20ce10c6a052be6cb01"
+  "h": "c20ce10c6a052be6cb01",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 4.405,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797861600000
+  },
+  "bi": {
+   "e": 4.405,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797919200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|DODO",
@@ -50404,13 +50612,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan beli melemah, deviasi atas gagal bertahan",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1399,
   "prev": "c20ce10c6a052be6cb01",
-  "h": "d5c9bd52accd41d220f3"
+  "h": "d5c9bd52accd41d220f3",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.03697,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797832800000
+  },
+  "bi": {
+   "e": 0.03697,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797832800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|TAO",
@@ -50427,13 +50648,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1400,
   "prev": "d5c9bd52accd41d220f3",
-  "h": "42cda4af8f93ff6ed536"
+  "h": "42cda4af8f93ff6ed536",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 169.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797883200000
+  },
+  "bi": {
+   "e": 169.4,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797976800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|HBAR",
@@ -50486,13 +50720,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1402,
   "prev": "d076910f68999e1fc6eb",
-  "h": "8773769ac80fd8076b2f"
+  "h": "8773769ac80fd8076b2f",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 2.644,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797836400000
+  },
+  "bi": {
+   "e": 2.644,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797843600000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|LUNA",
@@ -50509,13 +50756,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1403,
   "prev": "8773769ac80fd8076b2f",
-  "h": "994de6c5845185ae1e4e"
+  "h": "994de6c5845185ae1e4e",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.0289,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797829200000
+  },
+  "bi": {
+   "e": 0.0289,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797847200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|PEPE",
@@ -50532,13 +50792,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1404,
   "prev": "994de6c5845185ae1e4e",
-  "h": "4bf0507801838f358cca"
+  "h": "4bf0507801838f358cca",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.00000402,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797850800000
+  },
+  "bi": {
+   "e": 0.00000402,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797976800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|ENA",
@@ -50555,13 +50828,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1405,
   "prev": "4bf0507801838f358cca",
-  "h": "3635eccc863376093d6d"
+  "h": "3635eccc863376093d6d",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.1258,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797843600000
+  },
+  "bi": {
+   "e": 0.1258,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797865200000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|LTC",
@@ -50578,13 +50864,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1406,
   "prev": "3635eccc863376093d6d",
-  "h": "b9510a0a12b6db9abe01"
+  "h": "b9510a0a12b6db9abe01",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 42.71,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797843600000
+  },
+  "bi": {
+   "e": 42.71,
+   "h": "kedaluwarsa",
+   "R": 0.872,
+   "tx": 1798433796405
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|XAUT",
@@ -50601,13 +50900,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": -0.58,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1407,
   "prev": "b9510a0a12b6db9abe01",
-  "h": "77ffdbbc89c683bb7220"
+  "h": "77ffdbbc89c683bb7220",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 3650.83,
+   "h": "kedaluwarsa",
+   "R": -0.688,
+   "tx": 1798433796405
+  },
+  "bi": {
+   "e": 3650.83,
+   "h": "kedaluwarsa",
+   "R": 0.688,
+   "tx": 1798433796405
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|MMT",
@@ -50624,13 +50936,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1408,
   "prev": "77ffdbbc89c683bb7220",
-  "h": "262d2dc75ef18f267e4f"
+  "h": "262d2dc75ef18f267e4f",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.1345,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797836400000
+  },
+  "bi": {
+   "e": 0.1345,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797832800000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|PUMP",
@@ -50647,13 +50972,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1409,
   "prev": "262d2dc75ef18f267e4f",
-  "h": "55f702c51933374eb565"
+  "h": "55f702c51933374eb565",
+  "tx": 1798433796405,
+  "bm": {
+   "e": 0.002755,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797858000000
+  },
+  "bi": {
+   "e": 0.002755,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797872400000
+  }
  },
  {
   "id": "2026-12-21|Aturan Eliz|TRUMP",
@@ -52785,13 +53123,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1498,
   "prev": "297ecd813b1284009d53",
-  "h": "61730d32ccb106752c74"
+  "h": "61730d32ccb106752c74",
+  "tx": 1798426800000,
+  "bm": {
+   "e": 0.1077,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798318800000
+  },
+  "bi": {
+   "e": 0.1077,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798192800000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|BABY",
@@ -54291,7 +54642,19 @@
   "seq": 1562,
   "prev": "5b4116a59fbb208158ce",
   "h": "49d02a5520c2240273ab",
-  "tx": 1798398000000
+  "tx": 1798398000000,
+  "bm": {
+   "e": 0.00746,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798394400000
+  },
+  "bi": {
+   "e": 0.00746,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798430400000
+  }
  },
  {
   "id": "2026-12-27|Aturan Eliz|BIGTIME",
@@ -54868,5 +55231,534 @@
   "seq": 1587,
   "prev": "93429f8653cdeb330d10",
   "h": "2494571a2db49b8b80e2"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|PROM",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566145,
+  "due": 1799041366145,
+  "agen": "Aturan Eliz",
+  "aset": "PROM",
+  "arah": "LONG",
+  "entry": 3.669,
+  "sl": 3.5589,
+  "tp": 3.8891,
+  "harga_awal": 4.356,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Fib 0.75 tren naik, OBV divergence, RSI divergence, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1588,
+  "prev": "2494571a2db49b8b80e2",
+  "h": "5b635e3643022dc5f9cc"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|ZEC",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566146,
+  "due": 1799041366146,
+  "agen": "Aturan Eliz",
+  "aset": "ZEC",
+  "arah": "LONG",
+  "entry": 608.8,
+  "sl": 590.54,
+  "tp": 645.33,
+  "harga_awal": 795.7,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, Fib 0.75 tren naik, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1589,
+  "prev": "5b635e3643022dc5f9cc",
+  "h": "2584712614fcf23b74fa"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|XRP",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566146,
+  "due": 1799041366146,
+  "agen": "Aturan Eliz",
+  "aset": "XRP",
+  "arah": "LONG",
+  "entry": 0.7436,
+  "sl": 0.72129,
+  "tp": 0.78822,
+  "harga_awal": 0.7895,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1590,
+  "prev": "2584712614fcf23b74fa",
+  "h": "209f933d5c6695043da3"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|LINK",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566146,
+  "due": 1799041366146,
+  "agen": "Aturan Eliz",
+  "aset": "LINK",
+  "arah": "SHORT",
+  "entry": 7.888,
+  "sl": 8.1475,
+  "tp": 7.3689,
+  "harga_awal": 7.703,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1591,
+  "prev": "209f933d5c6695043da3",
+  "h": "df3aa4dc866ad2685540"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|BIGTIME",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "BIGTIME",
+  "arah": "LONG",
+  "entry": 0.00391,
+  "sl": 0.0037927,
+  "tp": 0.0041446,
+  "harga_awal": 0.00482,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1592,
+  "prev": "df3aa4dc866ad2685540",
+  "h": "268d34906885c9c8c2e1"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|NEAR",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "NEAR",
+  "arah": "LONG",
+  "entry": 2.177,
+  "sl": 2.1117,
+  "tp": 2.3076,
+  "harga_awal": 2.198,
+  "keyakinan": "",
+  "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1593,
+  "prev": "268d34906885c9c8c2e1",
+  "h": "752eca18a6e88685bc88"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|ENA",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "ENA",
+  "arah": "SHORT",
+  "entry": 0.1266,
+  "sl": 0.13748,
+  "tp": 0.10483,
+  "harga_awal": 0.126,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1594,
+  "prev": "752eca18a6e88685bc88",
+  "h": "28b8e6aa13764f7e5369"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|DOGE",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "DOGE",
+  "arah": "SHORT",
+  "entry": 0.04888,
+  "sl": 0.051818,
+  "tp": 0.043004,
+  "harga_awal": 0.04804,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1595,
+  "prev": "28b8e6aa13764f7e5369",
+  "h": "b3e77af09835cd19dd84"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|SUI",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "SUI",
+  "arah": "SHORT",
+  "entry": 0.5881,
+  "sl": 0.60833,
+  "tp": 0.54765,
+  "harga_awal": 0.5641,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1596,
+  "prev": "b3e77af09835cd19dd84",
+  "h": "2ae4f3f80b3ba03c0155"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|PEPE",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566147,
+  "due": 1799041366147,
+  "agen": "Aturan Eliz",
+  "aset": "PEPE",
+  "arah": "SHORT",
+  "entry": 0.00000405,
+  "sl": 0.0000041715,
+  "tp": 0.000003807,
+  "harga_awal": 0.00000375,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1597,
+  "prev": "2ae4f3f80b3ba03c0155",
+  "h": "9d0bb5b579830bb37d8f"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|LTC",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566148,
+  "due": 1799041366148,
+  "agen": "Aturan Eliz",
+  "aset": "LTC",
+  "arah": "SHORT",
+  "entry": 43.38,
+  "sl": 44.681,
+  "tp": 40.777,
+  "harga_awal": 41.85,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1598,
+  "prev": "9d0bb5b579830bb37d8f",
+  "h": "bc6998b8e7c06978e1e4"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|ADA",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566148,
+  "due": 1799041366148,
+  "agen": "Aturan Eliz",
+  "aset": "ADA",
+  "arah": "SHORT",
+  "entry": 0.1325,
+  "sl": 0.13648,
+  "tp": 0.12455,
+  "harga_awal": 0.1237,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1599,
+  "prev": "bc6998b8e7c06978e1e4",
+  "h": "69a3a28e09b851d8c7eb"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|ARB",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566148,
+  "due": 1799041366148,
+  "agen": "Aturan Eliz",
+  "aset": "ARB",
+  "arah": "SHORT",
+  "entry": 0.1104,
+  "sl": 0.11427,
+  "tp": 0.10266,
+  "harga_awal": 0.1012,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1600,
+  "prev": "69a3a28e09b851d8c7eb",
+  "h": "4cefeb58c836ff874bb5"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|AT",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566148,
+  "due": 1799041366148,
+  "agen": "Aturan Eliz",
+  "aset": "AT",
+  "arah": "LONG",
+  "entry": 0.0425,
+  "sl": 0.041225,
+  "tp": 0.04505,
+  "harga_awal": 0.0486,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, Wolf bullish: breakdown trendline gagal",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1601,
+  "prev": "4cefeb58c836ff874bb5",
+  "h": "a195f39b58e639979e17"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|AVAX",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566148,
+  "due": 1799041366148,
+  "agen": "Aturan Eliz",
+  "aset": "AVAX",
+  "arah": "SHORT",
+  "entry": 5.983,
+  "sl": 6.1625,
+  "tp": 5.624,
+  "harga_awal": 5.708,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1602,
+  "prev": "a195f39b58e639979e17",
+  "h": "c8095dcb1cd1537ed6cd"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|ETH",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "ETH",
+  "arah": "LONG",
+  "entry": 1458.4,
+  "sl": 1414.6,
+  "tp": 1545.9,
+  "harga_awal": 1578.97,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1603,
+  "prev": "c8095dcb1cd1537ed6cd",
+  "h": "41adb3e03d5c9e0acb6e"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|STRK",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "STRK",
+  "arah": "LONG",
+  "entry": 0.04781,
+  "sl": 0.046376,
+  "tp": 0.050679,
+  "harga_awal": 0.05869,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1604,
+  "prev": "41adb3e03d5c9e0acb6e",
+  "h": "78fd6fcdbdf42c04f5ef"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|PUMP",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "PUMP",
+  "arah": "LONG",
+  "entry": 0.002585,
+  "sl": 0.0024497,
+  "tp": 0.0028556,
+  "harga_awal": 0.00335,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1605,
+  "prev": "78fd6fcdbdf42c04f5ef",
+  "h": "7d049d879379e07e4789"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|UNI",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "UNI",
+  "arah": "LONG",
+  "entry": 4.225,
+  "sl": 4.0982,
+  "tp": 4.4785,
+  "harga_awal": 4.554,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1606,
+  "prev": "7d049d879379e07e4789",
+  "h": "e42389a90544beb0f945"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|TAO",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "TAO",
+  "arah": "LONG",
+  "entry": 163.5,
+  "sl": 156.91,
+  "tp": 176.68,
+  "harga_awal": 182,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1607,
+  "prev": "e42389a90544beb0f945",
+  "h": "c2f95d5fd9b4b9a1b11f"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|NVDAB",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "NVDAB",
+  "arah": "LONG",
+  "entry": 138.98,
+  "sl": 132.05,
+  "tp": 152.85,
+  "harga_awal": 141.93,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1608,
+  "prev": "c2f95d5fd9b4b9a1b11f",
+  "h": "578c548cf64f4b63ae78"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|TRX",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "TRX",
+  "arah": "LONG",
+  "entry": 0.277,
+  "sl": 0.26869,
+  "tp": 0.29362,
+  "harga_awal": 0.2866,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1609,
+  "prev": "578c548cf64f4b63ae78",
+  "h": "f8b65035818d9a9f5e8f"
+ },
+ {
+  "id": "2026-12-28|Aturan Eliz|XAUT",
+  "waktu": "2026-12-28 05:42 UTC",
+  "t": 1798436566149,
+  "due": 1799041366149,
+  "agen": "Aturan Eliz",
+  "aset": "XAUT",
+  "arah": "LONG",
+  "entry": 3600.3,
+  "sl": 3492.3,
+  "tp": 3816.3,
+  "harga_awal": 3607.56,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim",
+  "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "0537067ed55fc5be",
+  "fwd": 1,
+  "seq": 1610,
+  "prev": "f8b65035818d9a9f5e8f",
+  "h": "4cc8ee85c0e3921dd8d6"
  }
 ]
