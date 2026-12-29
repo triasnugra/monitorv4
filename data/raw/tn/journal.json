@@ -56258,13 +56258,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1593,
   "prev": "4b119601784eedce1ab3",
-  "h": "5983d6ccec46f8712434"
+  "h": "5983d6ccec46f8712434",
+  "tx": 1798462800000,
+  "bm": {
+   "e": 6.71,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798257600000
+  },
+  "bi": {
+   "e": 6.71,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798434000000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|XLM",
