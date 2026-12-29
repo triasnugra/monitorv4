@@ -35546,13 +35546,26 @@
   "keyakinan": "",
   "alasan": "Double Deviation: sweep ke-2 lebih dangkal, tekanan jual melemah, Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1169,
   "prev": "56da21b1d616428a6f2c",
-  "h": "b8004923f31adaaa77e3"
+  "h": "b8004923f31adaaa77e3",
+  "tx": 1798510558809,
+  "bm": {
+   "e": 0.7512,
+   "h": "TP",
+   "R": 2,
+   "tx": 1797976800000
+  },
+  "bi": {
+   "e": 0.7512,
+   "h": "SL",
+   "R": -1,
+   "tx": 1797973200000
+  }
  },
  {
   "id": "2026-12-22|Aturan Eliz|SOXLB",
@@ -38693,7 +38706,19 @@
   "seq": 1301,
   "prev": "8bc3eb5db1e6ca34e66e",
   "h": "d5a1aeab6c4a2d3f3de3",
-  "tx": 1798437600000
+  "tx": 1798437600000,
+  "bm": {
+   "e": 2.187,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798437600000
+  },
+  "bi": {
+   "e": 2.187,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798513200000
+  }
  },
  {
   "id": "2026-12-28|Aturan Eliz|DOGE",
@@ -38901,5 +38926,74 @@
   "seq": 1310,
   "prev": "70fe5efcc5c2ddcf40ff",
   "h": "864e31e772463fc1709b"
+ },
+ {
+  "id": "2026-12-29|Aturan Eliz|XRP",
+  "waktu": "2026-12-29 04:46 UTC",
+  "t": 1798519592508,
+  "due": 1799124392508,
+  "agen": "Aturan Eliz",
+  "aset": "XRP",
+  "arah": "LONG",
+  "entry": 0.75918,
+  "sl": 0.73641,
+  "tp": 0.80473,
+  "harga_awal": 0.7731,
+  "keyakinan": "",
+  "alasan": "Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "dcfc14e83216c90f",
+  "fwd": 1,
+  "seq": 1311,
+  "prev": "864e31e772463fc1709b",
+  "h": "c8b479758147a3e1d6f4"
+ },
+ {
+  "id": "2026-12-29|Aturan Eliz|MSTRB",
+  "waktu": "2026-12-29 04:46 UTC",
+  "t": 1798519592508,
+  "due": 1799124392508,
+  "agen": "Aturan Eliz",
+  "aset": "MSTRB",
+  "arah": "LONG",
+  "entry": 63.515,
+  "sl": 60.705,
+  "tp": 69.135,
+  "harga_awal": 64.26,
+  "keyakinan": "",
+  "alasan": "Wolf bullish: breakdown trendline gagal, RSI divergence",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "dcfc14e83216c90f",
+  "fwd": 1,
+  "seq": 1312,
+  "prev": "c8b479758147a3e1d6f4",
+  "h": "7005635d58a47bc82959"
+ },
+ {
+  "id": "2026-12-29|Aturan Eliz|LINK",
+  "waktu": "2026-12-29 04:46 UTC",
+  "t": 1798519592509,
+  "due": 1799124392509,
+  "agen": "Aturan Eliz",
+  "aset": "LINK",
+  "arah": "SHORT",
+  "entry": 7.6687,
+  "sl": 8.1475,
+  "tp": 6.7109,
+  "harga_awal": 7.588,
+  "keyakinan": "",
+  "alasan": "Wolf: breakout trendline gagal, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "dcfc14e83216c90f",
+  "fwd": 1,
+  "seq": 1313,
+  "prev": "7005635d58a47bc82959",
+  "h": "22166d2b2ec6c6012e82"
  }
 ]
