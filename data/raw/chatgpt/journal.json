@@ -38471,13 +38471,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, RSI divergence",
   "alert": "Menjelang penutupan weekly (Senin 00:00 UTC).",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1286,
   "prev": "310b85234867ba363643",
-  "h": "dc48bb1bdb959eaeb005"
+  "h": "dc48bb1bdb959eaeb005",
+  "tx": 1798657200000,
+  "bm": {
+   "e": 0.04856,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798441200000
+  },
+  "bi": {
+   "e": 0.04856,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798567200000
+  }
  },
  {
   "id": "2026-12-27|Aturan Eliz|PEPE",
@@ -39326,13 +39339,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1322,
   "prev": "373136295932e51b648b",
-  "h": "83d73152d1a7dc26f018"
+  "h": "83d73152d1a7dc26f018",
+  "tx": 1798664400000
  },
  {
   "id": "2026-12-30|Aturan Eliz|NVDAB",
