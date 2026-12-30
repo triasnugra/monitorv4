@@ -36065,13 +36065,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.73,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1191,
   "prev": "b526cdfe27d33f283a46",
-  "h": "ce8c051a3d7bbcc9529c"
+  "h": "ce8c051a3d7bbcc9529c",
+  "tx": 1798598413305,
+  "bm": {
+   "e": 0.1173,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798048800000
+  },
+  "bi": {
+   "e": 0.1173,
+   "h": "kedaluwarsa",
+   "R": -0.023,
+   "tx": 1798598413305
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|PEPE",
@@ -36088,13 +36101,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "kedaluwarsa",
+  "R": 0.96,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1192,
   "prev": "ce8c051a3d7bbcc9529c",
-  "h": "92b59edec88c1194ee17"
+  "h": "92b59edec88c1194ee17",
+  "tx": 1798598413305,
+  "bm": {
+   "e": 0.0000039,
+   "h": "kedaluwarsa",
+   "R": 0.405,
+   "tx": 1798598413305
+  },
+  "bi": {
+   "e": 0.0000039,
+   "h": "kedaluwarsa",
+   "R": -0.405,
+   "tx": 1798598413305
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|ONDO",
@@ -36180,13 +36206,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "tidak terisi",
+  "R": 0,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1196,
   "prev": "4a1af12a86af57255874",
-  "h": "a35fb6d8cf973f438235"
+  "h": "a35fb6d8cf973f438235",
+  "tx": 1798598413305,
+  "bm": {
+   "e": 41.64,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798048800000
+  },
+  "bi": {
+   "e": 41.64,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798444800000
+  }
  },
  {
   "id": "2026-12-23|Aturan Eliz|TAO",
@@ -37250,13 +37289,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1238,
   "prev": "89863854b032fbac7107",
-  "h": "c01696b6180e432b6b11"
+  "h": "c01696b6180e432b6b11",
+  "tx": 1798603200000,
+  "bm": {
+   "e": 7.967,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798279200000
+  },
+  "bi": {
+   "e": 7.967,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798441200000
+  }
  },
  {
   "id": "2026-12-25|Aturan Eliz|ETH",
