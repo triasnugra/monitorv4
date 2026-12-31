@@ -38030,13 +38030,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1264,
   "prev": "a933f3a6fb9730d0eda7",
-  "h": "2b329d6ec17598be1f0b"
+  "h": "2b329d6ec17598be1f0b",
+  "tx": 1798725600000,
+  "bm": {
+   "e": 0.00000397,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798426800000
+  },
+  "bi": {
+   "e": 0.00000397,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798322400000
+  }
  },
  {
   "id": "2026-12-26|Aturan Eliz|ENA",
@@ -38793,13 +38806,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, Wolf: breakout trendline gagal, searah tren",
   "alert": "Senin: Monday range sedang terbentuk, harga cenderung kotor. Tunggu. Monday Low/High jadi level kunci minggu ini.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1296,
   "prev": "3dcfa3a986ec949047b0",
-  "h": "f0875f74447fa85b9a1d"
+  "h": "f0875f74447fa85b9a1d",
+  "tx": 1798732800000,
+  "bm": {
+   "e": 7.649,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798678800000
+  },
+  "bi": {
+   "e": 7.649,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798567200000
+  }
  },
  {
   "id": "2026-12-28|Aturan Eliz|XRP",
@@ -39151,13 +39177,14 @@
   "keyakinan": "",
   "alasan": "Wolf bullish: breakdown trendline gagal, OBV divergence, RSI divergence",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1311,
   "prev": "864e31e772463fc1709b",
-  "h": "c8b479758147a3e1d6f4"
+  "h": "c8b479758147a3e1d6f4",
+  "tx": 1798732800000
  },
  {
   "id": "2026-12-29|Aturan Eliz|MSTRB",
@@ -39325,13 +39352,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1318,
   "prev": "0aa329efd252af24dddd",
-  "h": "0f45211e26a1b7f12f50"
+  "h": "0f45211e26a1b7f12f50",
+  "tx": 1798725600000
  },
  {
   "id": "2026-12-30|Aturan Eliz|NEAR",
@@ -39568,13 +39596,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "dcfc14e83216c90f",
   "fwd": 1,
   "seq": 1328,
   "prev": "1a559d6b0dc3fb290e0e",
-  "h": "33dfc03ee544e8536346"
+  "h": "33dfc03ee544e8536346",
+  "tx": 1798732800000
  },
  {
   "id": "2026-12-31|Aturan Eliz|ZAMA",

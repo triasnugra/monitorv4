@@ -58068,13 +58068,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1649,
   "prev": "0310667d7476f7928758",
-  "h": "b747ab85aa5dfa9c6e95"
+  "h": "b747ab85aa5dfa9c6e95",
+  "tx": 1798696200000,
+  "bm": {
+   "e": 0.003678,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798718400000
+  },
+  "bi": {
+   "e": 0.003678,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798696800000
+  }
  },
  {
   "id": "2026-12-31|Aturan Eliz|HOME",
