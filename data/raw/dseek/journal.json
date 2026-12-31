@@ -1402,5 +1402,28 @@
    "R": -1,
    "tx": 1797973200000
   }
+ },
+ {
+  "id": "2026-12-31|Aturan Eliz|XRP",
+  "waktu": "2026-12-31 05:48 UTC",
+  "t": 1798696131216,
+  "due": 1799300931216,
+  "agen": "Aturan Eliz",
+  "aset": "XRP",
+  "arah": "LONG",
+  "entry": 0.7556,
+  "sl": 0.73293,
+  "tp": 0.80094,
+  "harga_awal": 0.7571,
+  "keyakinan": "",
+  "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
+  "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "1eea4198621d8ad0",
+  "fwd": 1,
+  "seq": 40,
+  "prev": "fb3e758d0521070f9bb8",
+  "h": "a3cbdd0bb1c85df66c66"
  }
 ]

@@ -60431,13 +60431,14 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1715,
   "prev": "798e4b23b66140ec6479",
-  "h": "e38d6f8aa9b7be4f7fa4"
+  "h": "e38d6f8aa9b7be4f7fa4",
+  "tx": 1798687020000
  },
  {
   "id": "2026-12-31|Aturan Eliz|DASH",
