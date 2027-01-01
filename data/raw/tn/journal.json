@@ -60035,13 +60035,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday High lalu reclaim, searah tren",
   "alert": "",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "TP",
+  "R": 2,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1696,
   "prev": "3a0c2d5aa15a3e50dd51",
-  "h": "955d7203eb40f2d7f627"
+  "h": "955d7203eb40f2d7f627",
+  "tx": 1798743600000,
+  "bm": {
+   "e": 86.98,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798639200000
+  },
+  "bi": {
+   "e": 86.98,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798722000000
+  }
  },
  {
   "id": "2026-12-30|Aturan Eliz|ADA",
