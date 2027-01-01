@@ -1418,12 +1418,13 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim, OBV divergence, RSI divergence",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "1eea4198621d8ad0",
   "fwd": 1,
   "seq": 40,
   "prev": "fb3e758d0521070f9bb8",
-  "h": "a3cbdd0bb1c85df66c66"
+  "h": "a3cbdd0bb1c85df66c66",
+  "tx": 1798732800000
  }
 ]
