@@ -41055,5 +41055,28 @@
   "seq": 1385,
   "prev": "1139f4155ee00ff1a5df",
   "h": "fb9fd573fb09257553fb"
+ },
+ {
+  "id": "2027-01-02|Aturan Eliz|ALGO",
+  "waktu": "2027-01-02 04:48 UTC",
+  "t": 1798865313126,
+  "due": 1799470113126,
+  "agen": "Aturan Eliz",
+  "aset": "ALGO",
+  "arah": "SHORT",
+  "entry": 0.1075,
+  "sl": 0.12351,
+  "tp": 0.075471,
+  "harga_awal": 0.1068,
+  "keyakinan": "",
+  "alasan": "sweep Monday High lalu reclaim, searah tren",
+  "alert": "",
+  "hasil": "menunggu",
+  "R": "",
+  "engine": "dcfc14e83216c90f",
+  "fwd": 1,
+  "seq": 1386,
+  "prev": "fb9fd573fb09257553fb",
+  "h": "96cb2c27e6f99ae686f8"
  }
 ]
