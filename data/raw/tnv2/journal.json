@@ -56635,7 +56635,19 @@
   "seq": 1578,
   "prev": "6bd4d4d7d3821d5c1de5",
   "h": "ff4ecfd111bc986a17ac",
-  "tx": 1798567200000
+  "tx": 1798567200000,
+  "bm": {
+   "e": 7.783,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798840800000
+  },
+  "bi": {
+   "e": 7.783,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798441200000
+  }
  },
  {
   "id": "2026-12-27|Aturan Eliz|ETH",
@@ -58438,13 +58450,26 @@
   "keyakinan": "",
   "alasan": "sweep Monday Low lalu reclaim",
   "alert": "Hari terakhir bulan. Penutupan bulanan 00:00 UTC.; Libur panjang, volume tipis. Banyak bot dan flash dump.",
-  "hasil": "menunggu",
-  "R": "",
+  "hasil": "SL",
+  "R": -1,
   "engine": "0537067ed55fc5be",
   "fwd": 1,
   "seq": 1648,
   "prev": "22d72dc2e71a1f237eb4",
-  "h": "0310667d7476f7928758"
+  "h": "0310667d7476f7928758",
+  "tx": 1798837200000,
+  "bm": {
+   "e": 0.04806,
+   "h": "SL",
+   "R": -1,
+   "tx": 1798729200000
+  },
+  "bi": {
+   "e": 0.04806,
+   "h": "TP",
+   "R": 2,
+   "tx": 1798837200000
+  }
  },
  {
   "id": "2026-12-31|Aturan Eliz|PUMP",
